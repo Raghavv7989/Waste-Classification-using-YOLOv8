@@ -216,3 +216,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local macOS symlink and auto-downloaded large model weights
+.DS_Store
+streamlit-detection-tracking-app
+weights/
+streamlit-detection-tracking - app/weights/clip/
+streamlit-detection-tracking - app/weights/yolov8m-worldv2.pt
